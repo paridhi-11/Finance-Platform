@@ -1,4 +1,4 @@
-# Full Stack AI Fianace Platform 
+# Full Stack AI Finance Platform 
 
 An intelligent AI-Powered Personal Finance Management Platform built using Next.js, Supabase, Tailwind CSS, Prisma, Inngest, ArcJet, and Shadcn UI.  
 This platform helps users manage transactions, track budgets, monitor expenses, receive AI-driven financial insights, and securely organize personal finance data in a modern dashboard.
